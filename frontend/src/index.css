@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #101010;
+    color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #101010;
+    color: #ffffff;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #FF7900;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF7900] px-5 py-3 text-sm font-semibold text-[#101010] transition-all duration-200 hover:bg-[#FF9A3C] hover:shadow-orange-glow active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#333333] bg-[#222222] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:border-[#FF7900] hover:bg-[#292929] hover:text-[#FF9A3C] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .input-dark {
+    @apply w-full rounded-xl border border-[#333333] bg-[#181818] px-4 py-3 text-sm text-white placeholder-[#858585] transition-colors duration-200 focus:border-[#FF7900] focus:outline-none;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-[#333333] bg-[#222222] shadow-card-dark;
+  }
+
+  .card-elevated {
+    @apply rounded-2xl border border-[#333333] bg-[#292929] shadow-card-dark;
+  }
+}
